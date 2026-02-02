@@ -1,0 +1,25 @@
+# Environment
+.env
+.env.evolution
+.env.local
+
+# Dependencies
+node_modules/
+
+# Storage
+server/storage/conversations.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+evolution_instances/
